@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+backend/venv/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Python cache & artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Scratch & test scripts
+scratch/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary media files
+temp/
+*.tmp
+*.mp4
